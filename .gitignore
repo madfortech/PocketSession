@@ -1,2 +1,17 @@
-vendor
+# Composer dependencies
+/vendor/
+
+# Composer lock (optional for libraries)
 composer.lock
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# PHPStorm / VSCode / IDE
+.idea/
+.vscode/
+
+# Cache files
+*.cache
+.cache/

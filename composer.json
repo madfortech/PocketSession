@@ -2,7 +2,8 @@
     "name": "pocketphp/pocket-session",
     "description": "A simple session management library for Pocket PHP boilerplate",
     "keywords": ["session", "pocket-session"],
-    "version": "1.0.0-dev",
+
+    "version": "1.0.1-alpha",
     "require": {
         "php": "^8.2"
     },
@@ -11,5 +12,16 @@
             "PocketSession\\": "src/"
         }
     },
-    "minimum-stability": "dev"
+
+     "repositories": [
+    {
+      "type": "path",
+      "url": "C:/xampp/htdocs/PocketTesting"
+    }
+    ],
+    
+    "minimum-stability": "alpha",
+    "require-dev": {
+        "pocketphp/pocket-testing": "1.0.0-dev"
+    }
 }

@@ -13,12 +13,12 @@ class UserSession
         if (!self::$sessionStarted) {
             // Basic session configuration
             session_set_cookie_params([
-                'lifetime' => 86400, // 1 day
+                'lifetime' => 900, // 15 minutes
                 'path' => '/', // Path for the session cookie
                 'domain' => $_SERVER['HTTP_HOST'] ?? '', // Domain for the session cookie
                 'secure' => isset($_SERVER['HTTPS']), // Set to true if using HTTPS
                 'httponly' => true, // Prevent XSS attacks
-                'samesite' => 'Lax' // Prevent CSRF attacks
+                'samesite' => 'Strict' // Prevent CSRF attacks
             ]);
             
             session_start();
